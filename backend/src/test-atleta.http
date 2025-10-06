@@ -1,0 +1,23 @@
+POST http://localhost:3000/atleta
+Content-Type: application/json
+
+{
+  "dni": 39253682,
+  "nombre": "Facundo Barrera",
+  "tiempo": "2h 10m 60ms",
+  "posicion": 1,
+  "ciudadId": 1
+}
+
+GET http://localhost:3000/atleta
+
+GET http://localhost:3000/atleta/1
+
+PATCH http://localhost:3000/atleta/1
+Content-Type: application/json
+
+{
+  "posicion": 2
+}
+
+DELETE http://localhost:3000/atleta/1

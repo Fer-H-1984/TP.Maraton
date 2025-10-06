@@ -1,0 +1,44 @@
+
+
+POST http://localhost:3000/ciudad
+Content-Type: application/json
+
+{
+  "nombre": "Córdoba"
+}
+
+GET http://localhost:3000/ciudad
+
+PUT http://localhost:3000/ciudad/1
+Content-Type: application/json
+
+{
+  "nombre": "Córdoba Capital"
+}
+
+DELETE http://localhost:3000/ciudad/1
+
+
+POST http://localhost:3000/atletas
+Content-Type: application/json
+
+{
+  "dni": 12345678,
+  "nombre": "Fernando Huerta",
+  "tiempo": "2h 10m 30s",
+  "posicion": 1,
+  "ciudadId": 2
+}
+
+GET http://localhost:3000/atletas
+
+GET http://localhost:3000/atletas/1
+
+PATCH http://localhost:3000/atletas/1
+Content-Type: application/json
+
+{
+  "posicion": 2
+}
+
+DELETE http://localhost:3000/atletas/1
